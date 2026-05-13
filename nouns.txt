@@ -1,0 +1,5 @@
+man
+woman
+child
+soldier
+president
